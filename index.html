@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Timely Watches — Shop Premium Watches</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <h1 class="logo">Timely</h1>
+      <nav class="nav">
+        <input id="search" placeholder="Search watches..." />
+        <button id="cartBtn" class="cart-btn">Cart (<span id="cartCount">0</span>)</button>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero container">
+      <div>
+        <h2>Timeless Design, Modern Precision</h2>
+        <p>Explore our curated collection of premium wristwatches — crafted for every moment.</p>
+        <a href="#catalog" class="btn">Shop Collection</a>
+      </div>
+      <img src="https://picsum.photos/seed/herowatch/800/400" alt="Watches hero">
+    </section>
+
+    <section id="catalog" class="container catalog">
+      <div class="catalog-header">
+        <h3>Featured Watches</h3>
+        <div class="filters">
+          <select id="sortSelect">
+            <option value="default">Sort: Featured</option>
+            <option value="price-asc">Price: Low → High</option>
+            <option value="price-desc">Price: High → Low</option>
+            <option value="name-asc">Name A→Z</option>
+          </select>
+        </div>
+      </div>
+      <div id="products" class="products-grid"></div>
+    </section>
+
+    <section class="container about">
+      <h3>About Timely</h3>
+      <p>We believe in quality, precision and craft. Each watch is selected for elegance and reliability.</p>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>© <span id="year"></span> Timely Watches. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <!-- Product modal -->
+  <div id="productModal" class="modal hidden">
+    <div class="modal-content">
+      <button class="modal-close" id="modalClose">×</button>
+      <div class="modal-body" id="modalBody"></div>
+    </div>
+  </div>
+
+  <!-- Cart drawer -->
+  <aside id="cartDrawer" class="cart-drawer hidden">
+    <div class="cart-header">
+      <h4>Your Cart</h4>
+      <button id="closeCart">Close</button>
+    </div>
+    <div id="cartItems" class="cart-items"></div>
+    <div class="cart-footer">
+      <div class="total">Total: $<span id="cartTotal">0.00</span></div>
+      <button id="checkoutBtn" class="btn primary">Checkout</button>
+    </div>
+  </aside>
+
+  <script src="script.js"></script>
+</body>
+</html>
